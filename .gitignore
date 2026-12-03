@@ -1,0 +1,72 @@
+# ==========================================
+# KiCad Temporary, Backup & Lock Files
+# ==========================================
+# Auto-save and backup files
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# Lock files (created while a file is open)
+~*.lck
+*.lck
+*.kicad_prl
+
+# Netlists & intermediate simulation/autoroute files
+*.net
+*.dsn
+*.ses
+*.rpt
+fp-info-cache
+
+# Keep /releases/ tracked, but ignore loose temporary fabrication outputs
+*.gbr
+*.drl
+*.pos
+!hardware/releases/**
+
+# ==========================================
+# Embedded Firmware Build Artifacts
+# ==========================================
+# Build directories & compiled binaries
+build/
+Build/
+Debug/
+Release/
+out/
+dist/
+*.o
+*.obj
+*.d
+*.elf
+*.bin
+*.hex
+*.s19
+*.map
+*.lst
+*.a
+*.su
+*.cyclo
+
+# PlatformIO / ESP-IDF / Zephyr / Rust
+.pio/
+sdkconfig.old
+managed_components/
+target/
+
+# ==========================================
+# IDEs & OS Junk
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
